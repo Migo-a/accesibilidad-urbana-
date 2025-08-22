@@ -1,0 +1,17 @@
+{
+"type": "FeatureCollection",
+"name": "paradas_bus",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "id": 1008191222, "name": "Parada de bus" }, "geometry": { "type": "Point", "coordinates": [ -71.9761694, -13.5148206 ] } },
+{ "type": "Feature", "properties": { "id": 3225889764, "name": "Paradero San Francisco" }, "geometry": { "type": "Point", "coordinates": [ -71.980881, -13.5187235 ] } },
+{ "type": "Feature", "properties": { "id": 3225934876, "name": "Pampa del Castillo" }, "geometry": { "type": "Point", "coordinates": [ -71.9764545, -13.5196481 ] } },
+{ "type": "Feature", "properties": { "id": 3225934877, "name": "Parada de bus" }, "geometry": { "type": "Point", "coordinates": [ -71.9763384, -13.5186378 ] } },
+{ "type": "Feature", "properties": { "id": 4350116802, "name": "Santa Teresa" }, "geometry": { "type": "Point", "coordinates": [ -71.9812017, -13.5157597 ] } },
+{ "type": "Feature", "properties": { "id": 4353295296, "name": "Parada de bus" }, "geometry": { "type": "Point", "coordinates": [ -71.9788333, -13.5192985 ] } },
+{ "type": "Feature", "properties": { "id": 4367931008, "name": "Paradero Maruri" }, "geometry": { "type": "Point", "coordinates": [ -71.9766861, -13.5188321 ] } },
+{ "type": "Feature", "properties": { "id": 4900685321, "name": "Parada de bus" }, "geometry": { "type": "Point", "coordinates": [ -71.9795876, -13.5184034 ] } },
+{ "type": "Feature", "properties": { "id": 8421621619, "name": "Paradero Ayacucho" }, "geometry": { "type": "Point", "coordinates": [ -71.977655, -13.5194418 ] } },
+{ "type": "Feature", "properties": { "id": 9325199140, "name": "Parada de bus" }, "geometry": { "type": "Point", "coordinates": [ -71.9757357, -13.5166102 ] } }
+]
+}
